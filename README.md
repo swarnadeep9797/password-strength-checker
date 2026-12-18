@@ -4,7 +4,7 @@ A clean, private, real-time password strength checker built with Flask, HTML, CS
 
 ## Live Demo
 
-https://YOUR-RENDER-LINK.onrender.com
+[https://YOUR-RENDER-LINK.onrender.com](https://password-strength-checker-sxe6.onrender.com)
 
 The site is hosted on a free plan, so the first visit after a quiet period may take about 50 seconds to load.
 
